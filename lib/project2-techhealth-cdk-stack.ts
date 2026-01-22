@@ -43,7 +43,7 @@ export class Project2TechhealthCdkStack extends cdk.Stack {
 
     // Allow SSH from your IP only
     ec2SecurityGroup.addIngressRule(
-      ec2.Peer.ipv4('162.199.95.253/32'),
+      ec2.Peer.ipv4('YOUR_IP_HERE/32'),  // Replace with your IP before deploying
       ec2.Port.tcp(22),
       'Allow SSH from my IP'
     );
